@@ -80,7 +80,7 @@
                 container.innerHTML = `
                     <div class="sector-inner-grid">
                         <div>
-                            <h3 style="font-size: 1.25rem; font-weight: 700; color: #ffffff; margin-bottom: 0.5rem;">${data.title}</h3>
+                            <h3 style="font-size: 1.25rem; font-weight: 700; color: #0a2b19d3; margin-bottom: 0.5rem;">${data.title}</h3>
                             <p style="color: var(--text-muted); font-size: 0.9rem;">${data.desc}</p>
                         </div>
                         <div class="sector-bullets">
