@@ -398,16 +398,28 @@ main { counter-reset: section; }
     color: var(--accent-indigo); margin-bottom: 1rem;
 }
 .about-box .section-title { max-width: 22ch; }
+
+
 .avatar-wrapper {
-    width: 100%; max-width: 21rem; aspect-ratio: 4 / 5;
-    border-radius: 0.75rem; overflow: hidden;
+    width: clamp(5.5rem, 20vw, 8.5rem); /* ~88px no mobile, ~136px no desktop */
+    aspect-ratio: 4 / 5;
+    border-radius: 0.625rem;
+    overflow: hidden;
     border: 1px solid var(--border-color);
     background-color: var(--bg-surface);
-    box-shadow: 0 10px 30px rgba(36, 66, 58, 0.10);
-    margin: 1.5rem 0;
+    box-shadow: 0 4px 14px rgba(36, 66, 58, 0.08);
+    margin: 1rem 0;
     position: relative;
 }
-.avatar-wrapper img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.avatar-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
 .avatar-dimmer { display: none; }
 .divider-line { display: none; }
 .btn-about {
