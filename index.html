@@ -590,4 +590,14 @@ Trabalho diretamente com cada cliente, sem intermediários. <br> <br>Desde o pri
     </footer>
 
     <script src="script.js"></script>
+    <script>
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      if (location.search.includes('utm_')) {
+        history.replaceState({}, '', location.pathname + location.hash);
+      }
+    }, 2000);
+  });
+</script>
+   </body> 
 </html>
